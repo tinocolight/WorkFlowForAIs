@@ -48,6 +48,7 @@ Written after each merge by GitHub Actions. Do not edit the table by hand.
 | `LimitedTokens/WebApp/r0003` | Evaluating | candidate | Open | 0 | `Workflows/LimitedTokens/WebApp/r0003/` |
 | `LimitedTokens/WebApp/r0002` | Evaluating | superseded | Open | 0 | `Workflows/LimitedTokens/WebApp/r0002/` |
 | `LimitedTokens/WebApp/r0001` | Evaluating | superseded | Open | 0 | `Workflows/LimitedTokens/WebApp/r0001/` |
+| `ProofFirst/Application/r0001` | Theorized | candidate | Open | 0 | `Workflows/ProofFirst/Application/r0001/` |
 <!-- END GENERATED: revisions -->
 
 ## License
